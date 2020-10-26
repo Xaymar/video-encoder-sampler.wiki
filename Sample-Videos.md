@@ -8,7 +8,7 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 * **Resolution:** 2560x1440@60.00
 * **Aspect Ratio:** 16:9 (Pixel Ratio: 1.1)
 * **Format:** YUV444/BT.709/PC
-* **[Preview]()**
+* **[Preview](https://www.youtube.com/watch?v=sYUGEodNYBs)**
 * **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/arma_3-001.torrent)
 
 ### ARMA 3 002: "Short walking section through heavy foliage"
@@ -16,7 +16,7 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 * **Resolution:** 1920x1080@60.00
 * **Aspect Ratio:** 16:9 (Pixel Ratio: 1.1)
 * **Format:** YUV444/BT.709/PC
-* **[Preview]()**
+* **[Preview](https://youtu.be/AAz4mNH-aRA)**
 * **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/arma_3-002.torrent)
 
 ### DotA 2 001: "Fight between Secret and Nigma"
