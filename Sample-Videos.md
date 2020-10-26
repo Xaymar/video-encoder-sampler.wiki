@@ -18,3 +18,43 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 * **Format:** YUV444/BT.709/PC
 * **[Preview]()**
 * **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/arma_3-002.torrent)
+
+### DotA 2 001: "Fight between Secret and Nigma"
+* **Tags:** Battle Arena, Medium Complexity, Medium Motion, Foliage, High Contrast, Birds Eye
+* **Resolution:** 1920x1080@60.00
+* **Aspect Ratio:** 16:9 (Pixel Ratio: 1.1)
+* **Format:** YUV444/BT.709/PC
+* **[Preview](https://www.youtube.com/watch?v=nmR2c_vERic)**
+* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/dota_2-001.torrent)
+
+### Final Fantasy XIV 001: "The Singularity Reactor - King Thordan"
+* **Tags:** RPG, MMO, Low Motion, High Complexity, Flashing Effects, 
+* **Resolution:** 1920x1080@60.00
+* **Aspect Ratio:** 16:9 (Pixel Ratio: 1.1)
+* **Format:** YUV444/BT.709/PC
+* **[Preview](https://www.youtube.com/watch?v=ZJjb7wzuA6Q)**
+* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/final_fantasy_xiv-001.torrent)
+
+### Final Fantasy XIV 002: "The Singularity Reactor - King Thordan Phase Transition"
+* **Tags:** RPG, MMO, Flashing Effects, High Complexity, Low Motion
+* **Resolution:** 1920x1080@60.00
+* **Aspect Ratio:** 16:9 (Pixel Ratio: 1.1)
+* **Format:** YUV444/BT.709/PC
+* **[Preview](https://www.youtube.com/watch?v=onWDlYxbJz4)**
+* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/final_fantasy_xiv-002.torrent)
+
+### Final Fantasy XIV 003: "The Orbonne Monastery - Mustadio Phase Transition"
+* **Tags:** RPG, MMO, Flashing Effects, High Complexity, Low Motion
+* **Resolution:** 1920x1080@60.00
+* **Aspect Ratio:** 16:9 (Pixel Ratio: 1.1)
+* **Format:** YUV444/BT.709/PC
+* **[Preview](https://www.youtube.com/watch?v=p6j07ZF6rRg)**
+* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/final_fantasy_xiv-003.torrent)
+
+### Final Fantasy XIV 004: "The Orbonne Monastery - The Thunder God Phase Transition"
+* **Tags:** RPG, MMO, Flashing Effects, High Complexity, Low Motion
+* **Resolution:** 1920x1080@60.00
+* **Aspect Ratio:** 16:9 (Pixel Ratio: 1.1)
+* **Format:** YUV444/BT.709/PC
+* **[Preview](https://www.youtube.com/watch?v=cz3ynTd0ndo)**
+* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/final_fantasy_xiv-004.torrent)
