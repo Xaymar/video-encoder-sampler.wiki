@@ -108,7 +108,7 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 * **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/forza_horizon_4-001.torrent)
 
 ### Forza 4 Horizon 001: "Racing at Dusk"
-* **Tags:** Simulation, Arcade, Racing, Motion Blur, Medium Complexity, Medium Motion, Foliage, Realistic
+* **Tags:** Simulation, Arcade, Racing, Motion Blur, Medium Complexity, Medium Motion, Foliage, Realistic, Dark
 * **Resolution:** 1920x1080@60.00
 * **Aspect Ratio:** 16:9 (Pixel Ratio: 1.1)
 * **Format:** YUV444/BT.709/PC
@@ -158,6 +158,14 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 ### Risk of Rain 2 001: "Grass Plains"
 * **Tags:** Stylized, Third Person, Flashing Effects, Medium Motion, Low Complexity, Heavy Screen-Space Effects
 * **Resolution:** 2560x1440@60.00
+* **Aspect Ratio:** 16:9 (Pixel Ratio: 1:1)
+* **Format:** YUV444/BT.709/PC
+* **[Preview](https://www.youtube.com/watch?v=-DgVK7pyEk8&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=20)**
+* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/risk_of_rain_2-001.torrent)
+
+### Satisfactory 001: "Exploration at Night"
+* **Tags:** Simulation, Realistic, First Person, High Motion, High Complexity, Translucent Effects, Dark, Foliage, Grass
+* **Resolution:** 1920x1080@60.00
 * **Aspect Ratio:** 16:9 (Pixel Ratio: 1:1)
 * **Format:** YUV444/BT.709/PC
 * **[Preview](https://www.youtube.com/watch?v=-DgVK7pyEk8&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=20)**
