@@ -58,3 +58,36 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 * **Format:** YUV444/BT.709/PC
 * **[Preview](https://www.youtube.com/watch?v=cz3ynTd0ndo)**
 * **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/final_fantasy_xiv-004.torrent)
+
+### GRIP 001: "Racing on Space Station"
+* **Tags:** Racing, Fast Paced, Fast Motion, Medium Complexity, Grainy, Space, Realistic, Futuristic
+* **Resolution:** 1920x1080@60.00
+* **Aspect Ratio:** 16:9 (Pixel Ratio: 1:1)
+* **Format:** YUV444/BT.709/PC
+* **[Preview](https://www.youtube.com/watch?v=th39oOuI5H8)**
+* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/grip-001.torrent)
+
+### GRIP 002: "Race through orange desert"
+* **Tags:** Racing, Fast Paced, Fast Motion, Medium Complexity, Desert, Orange, 
+* **Resolution:** 1920x1080@60.00
+* **Aspect Ratio:** 16:9 (Pixel Ratio: 1:1)
+* **Format:** YUV444/BT.709/PC
+* **[Preview](https://www.youtube.com/watch?v=Ni1cFjADDQQ)**
+* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/grip-002.torrent)
+
+### GRIP 003: "Racing through less orange desert"
+* **Tags:** Racing, Fast Paced, Fast Motion, High Complexity, Tunnels, Realistic, 
+* **Resolution:** 1920x1080@60.00
+* **Aspect Ratio:** 16:9 (Pixel Ratio: 1:1)
+* **Format:** YUV444/BT.709/PC
+* **[Preview](https://www.youtube.com/watch?v=_d8xvrxUFts)**
+* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/grip-003.torrent)
+
+## Template
+### (Title) (Index): "(Description)"
+* **Tags:** (Tags)
+* **Resolution:** (Width)x(Height)@(FPS)
+* **Aspect Ratio:** (Aspect Ratio) (Pixel Ratio: (Pixel Ratio))
+* **Format:** (Pixel Format)/(Color Space)/(Color Range)
+* **[Preview]()**
+* **Download:** [Torrent]() | [Direct]()
