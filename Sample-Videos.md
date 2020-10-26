@@ -155,6 +155,14 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 * **[Preview](https://www.youtube.com/watch?v=sDmqvBeLb6M&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=19)**
 * **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/noita-002.torrent)
 
+### Risk of Rain 2 001: "Grass Plains"
+* **Tags:** Stylized, Third Person, Flashing Effects, Medium Motion, Low Complexity, Heavy Screen-Space Effects
+* **Resolution:** 2560x1440@60.00
+* **Aspect Ratio:** 16:9 (Pixel Ratio: 1:1)
+* **Format:** YUV444/BT.709/PC
+* **[Preview](https://www.youtube.com/watch?v=-DgVK7pyEk8&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=20)**
+* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/risk_of_rain_2-001.torrent)
+
 ## Template
 ### (Title) (Index): "(Description)"
 * **Tags:** (Tags)
