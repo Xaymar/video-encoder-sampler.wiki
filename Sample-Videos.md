@@ -171,6 +171,30 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 * **[Preview](https://www.youtube.com/watch?v=zZk3czLK2Dc&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=21)**
 * **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/satisfactory-001.torrent)
 
+### Space Engineers 001: "Inner Parts of the Station"
+* **Tags:** Simulation, First Person, Low Motion, Medium Complexity
+* **Resolution:** 2560x1440@60.00
+* **Aspect Ratio:** 16:9 (Pixel Ratio: 1:1)
+* **Format:** YUV444/BT.709/PC
+* **[Preview](https://www.youtube.com/watch?v=Yu1NR9mmdJg&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=22)**
+* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/space_engineers-001.torrent)
+
+### Space Engineers 002: "Inner Parts of the Station while in Combat"
+* **Tags:** Simulation, First Person, Low Motion, Medium Complexity
+* **Resolution:** 2560x1440@60.00
+* **Aspect Ratio:** 16:9 (Pixel Ratio: 1:1)
+* **Format:** YUV444/BT.709/PC
+* **[Preview](https://www.youtube.com/watch?v=Yu1NR9mmdJg&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=22)**
+* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/space_engineers-002.torrent)
+
+### Space Engineers 003: "Observation deck while in Combat"
+* **Tags:** Simulation, First Person, Low Motion, Medium Complexity
+* **Resolution:** 2560x1440@60.00
+* **Aspect Ratio:** 16:9 (Pixel Ratio: 1:1)
+* **Format:** YUV444/BT.709/PC
+* **[Preview](https://www.youtube.com/watch?v=097XvKICCjc&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=23)**
+* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/space_engineers-003.torrent)
+
 ## Template
 ### (Title) (Index): "(Description)"
 * **Tags:** (Tags)
