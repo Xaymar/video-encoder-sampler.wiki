@@ -168,8 +168,8 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 * **Resolution:** 1920x1080@60.00
 * **Aspect Ratio:** 16:9 (Pixel Ratio: 1:1)
 * **Format:** YUV444/BT.709/PC
-* **[Preview](https://www.youtube.com/watch?v=-DgVK7pyEk8&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=20)**
-* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/risk_of_rain_2-001.torrent)
+* **[Preview](https://www.youtube.com/watch?v=zZk3czLK2Dc&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=21)**
+* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/satisfactory-001.torrent)
 
 ## Template
 ### (Title) (Index): "(Description)"
