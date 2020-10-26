@@ -8,7 +8,7 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 * **Resolution:** 2560x1440@60.00
 * **Aspect Ratio:** 16:9 (Pixel Ratio: 1.1)
 * **Format:** YUV444/BT.709/PC
-* **[Preview](https://www.youtube.com/watch?v=sYUGEodNYBs)**
+* **[Preview](https://www.youtube.com/watch?v=ns7ScwHZPFU&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-)**
 * **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/arma_3-001.torrent)
 
 ### ARMA 3 002: "Short walking section through heavy foliage"
@@ -16,7 +16,7 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 * **Resolution:** 1920x1080@60.00
 * **Aspect Ratio:** 16:9 (Pixel Ratio: 1.1)
 * **Format:** YUV444/BT.709/PC
-* **[Preview](https://youtu.be/AAz4mNH-aRA)**
+* **[Preview](https://www.youtube.com/watch?v=uuCOAyvQzZc&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=2)**
 * **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/arma_3-002.torrent)
 
 ### DotA 2 001: "Fight between Secret and Nigma"
@@ -24,7 +24,7 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 * **Resolution:** 1920x1080@60.00
 * **Aspect Ratio:** 16:9 (Pixel Ratio: 1.1)
 * **Format:** YUV444/BT.709/PC
-* **[Preview](https://www.youtube.com/watch?v=nmR2c_vERic)**
+* **[Preview](https://www.youtube.com/watch?v=BzQGn3kkqy8&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=8)**
 * **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/dota_2-001.torrent)
 
 ### Final Fantasy XIV 001: "The Singularity Reactor - King Thordan"
@@ -32,7 +32,7 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 * **Resolution:** 1920x1080@60.00
 * **Aspect Ratio:** 16:9 (Pixel Ratio: 1.1)
 * **Format:** YUV444/BT.709/PC
-* **[Preview](https://www.youtube.com/watch?v=ZJjb7wzuA6Q)**
+* **[Preview](https://www.youtube.com/watch?v=FlscsMln7oQ&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=9)**
 * **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/final_fantasy_xiv-001.torrent)
 
 ### Final Fantasy XIV 002: "The Singularity Reactor - King Thordan Phase Transition"
@@ -40,7 +40,7 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 * **Resolution:** 1920x1080@60.00
 * **Aspect Ratio:** 16:9 (Pixel Ratio: 1.1)
 * **Format:** YUV444/BT.709/PC
-* **[Preview](https://www.youtube.com/watch?v=onWDlYxbJz4)**
+* **[Preview](https://www.youtube.com/watch?v=DXDREZJJuEM&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=10)**
 * **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/final_fantasy_xiv-002.torrent)
 
 ### Final Fantasy XIV 003: "The Orbonne Monastery - Mustadio Phase Transition"
@@ -48,7 +48,7 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 * **Resolution:** 1920x1080@60.00
 * **Aspect Ratio:** 16:9 (Pixel Ratio: 1.1)
 * **Format:** YUV444/BT.709/PC
-* **[Preview](https://www.youtube.com/watch?v=p6j07ZF6rRg)**
+* **[Preview](https://www.youtube.com/watch?v=jz594i4wD4g&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=11)**
 * **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/final_fantasy_xiv-003.torrent)
 
 ### Final Fantasy XIV 004: "The Orbonne Monastery - The Thunder God Phase Transition"
@@ -56,7 +56,7 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 * **Resolution:** 1920x1080@60.00
 * **Aspect Ratio:** 16:9 (Pixel Ratio: 1.1)
 * **Format:** YUV444/BT.709/PC
-* **[Preview](https://www.youtube.com/watch?v=cz3ynTd0ndo)**
+* **[Preview](https://www.youtube.com/watch?v=D_eNBhvzb2w&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=12)**
 * **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/final_fantasy_xiv-004.torrent)
 
 ### GRIP 001: "Racing on Space Station"
@@ -64,7 +64,7 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 * **Resolution:** 1920x1080@60.00
 * **Aspect Ratio:** 16:9 (Pixel Ratio: 1:1)
 * **Format:** YUV444/BT.709/PC
-* **[Preview](https://www.youtube.com/watch?v=th39oOuI5H8)**
+* **[Preview](https://www.youtube.com/watch?v=b_dPJXUkLAc&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=15)**
 * **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/grip-001.torrent)
 
 ### GRIP 002: "Race through orange desert"
@@ -72,7 +72,7 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 * **Resolution:** 1920x1080@60.00
 * **Aspect Ratio:** 16:9 (Pixel Ratio: 1:1)
 * **Format:** YUV444/BT.709/PC
-* **[Preview](https://www.youtube.com/watch?v=Ni1cFjADDQQ)**
+* **[Preview](https://www.youtube.com/watch?v=J6rnAGcnYTg&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=16)**
 * **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/grip-002.torrent)
 
 ### GRIP 003: "Racing through less orange desert"
@@ -80,7 +80,7 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 * **Resolution:** 1920x1080@60.00
 * **Aspect Ratio:** 16:9 (Pixel Ratio: 1:1)
 * **Format:** YUV444/BT.709/PC
-* **[Preview](https://www.youtube.com/watch?v=_d8xvrxUFts)**
+* **[Preview](https://www.youtube.com/watch?v=ONdOa25MruE&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=18)**
 * **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/grip-003.torrent)
 
 ## Template
