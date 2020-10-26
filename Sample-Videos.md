@@ -99,6 +99,22 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 * **[Preview](https://www.youtube.com/watch?v=D_eNBhvzb2w&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=12)**
 * **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/final_fantasy_xiv-004.torrent)
 
+### Forza 4 Horizon 001: "Racing at Day"
+* **Tags:** Simulation, Arcade, Racing, Motion Blur, Medium Complexity, Medium Motion, Foliage, Realistic
+* **Resolution:** 1920x1080@60.00
+* **Aspect Ratio:** 16:9 (Pixel Ratio: 1.1)
+* **Format:** YUV444/BT.709/PC
+* **[Preview](https://www.youtube.com/watch?v=hTz7P163qnU&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=13)**
+* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/forza_horizon_4-001.torrent)
+
+### Forza 4 Horizon 001: "Racing at Dusk"
+* **Tags:** Simulation, Arcade, Racing, Motion Blur, Medium Complexity, Medium Motion, Foliage, Realistic
+* **Resolution:** 1920x1080@60.00
+* **Aspect Ratio:** 16:9 (Pixel Ratio: 1.1)
+* **Format:** YUV444/BT.709/PC
+* **[Preview](https://www.youtube.com/watch?v=YX22gPQWiuw&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=14)**
+* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/forza_horizon_4-002.torrent)
+
 ### GRIP 001: "Racing on Space Station"
 * **Tags:** Racing, Fast Paced, Fast Motion, Medium Complexity, Grainy, Space, Realistic, Futuristic
 * **Resolution:** 1920x1080@60.00
