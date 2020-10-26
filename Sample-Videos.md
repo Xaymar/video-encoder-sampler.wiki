@@ -35,6 +35,30 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 * **[Preview](https://www.youtube.com/watch?v=K24c99IndqE&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=4)**
 * **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/beat_hazard-002.torrent)
 
+### Black Mesa 001: "Fighting Section in Labs"
+* **Tags:** Shooter, Low Motion, First Person, Low Complexity
+* **Resolution:** 1920x1080@60.00
+* **Aspect Ratio:** 16:9 (Pixel Ratio: 1.1)
+* **Format:** YUV444/BT.709/PC
+* **[Preview](https://www.youtube.com/watch?v=6eNzEinhs14&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=5)**
+* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/black_mesa-001.torrent)
+
+### Black Mesa 002: "Freezer and Vent time"
+* **Tags:** Shooter, Low Motion, First Person, Medium Complexity, Translucent Effects
+* **Resolution:** 1920x1080@60.00
+* **Aspect Ratio:** 16:9 (Pixel Ratio: 1.1)
+* **Format:** YUV444/BT.709/PC
+* **[Preview](https://www.youtube.com/watch?v=EQlHQVgvd7Y&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=6)**
+* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/black_mesa-002.torrent)
+
+### Black Mesa 003: "Prop Section in Storage Area"
+* **Tags:** Shooter, Medium Motion, First Person, Medium Complexity
+* **Resolution:** 1920x1080@60.00
+* **Aspect Ratio:** 16:9 (Pixel Ratio: 1.1)
+* **Format:** YUV444/BT.709/PC
+* **[Preview](https://www.youtube.com/watch?v=RSLrQJXGmuI&list=PLp0Iopq62EOH4Hb2F0JnfFWIWfFQ7EwK-&index=7)**
+* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/black_mesa-003.torrent)
+
 ### DotA 2 001: "Fight between Secret and Nigma"
 * **Tags:** Battle Arena, Medium Complexity, Medium Motion, Foliage, High Contrast, Birds Eye
 * **Resolution:** 1920x1080@60.00
