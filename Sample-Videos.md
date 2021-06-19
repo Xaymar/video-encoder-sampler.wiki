@@ -3,38 +3,14 @@ Video are not shipped with the project because of size constraints, and should b
 # Creative Commons Attribution ShareAlike 4.0 <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a>
 This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
 
-## 4:4:4, sRGB, 120 FPS
-### GRIP: Combat Racing 004
-* **Tags:** Simulation, Racing, Realistic, Futuristic, Fast Motion, Medium Complexity, High Framerate, 120 FPS
-* **Resolution:** 1920x1080@120.00
-* **Aspect Ratio:** 16:9 (Pixel Ratio: 1:1)
-* **Format:** YUV444/sRGB/Full
-* **[Preview](https://www.youtube.com/watch?v=Jgr1YiH8Nkk)**
-* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/grip_combat_racing-004.torrent)
+## sRGB 4:4:4
+### Grip: Combat Racing
+* **Resolution:** 2560x1440@60.00FPS (DAR 16:9, SAR 1:1)
+* **Tags:** Racing, Simulation, Third Person, High Spatial Complexity, Low Temporal Complexity
+* **Format:** YUV444/sRGB/PC
+* **Download:** [Torrent](https://cdn.xaymar.com/encoding-samples/video/grip_combat_racing-001.mp4)
 
-### GRIP: Combat Racing 005
-* **Tags:** Simulation, Racing, Realistic, Futuristic, Fast Motion, Medium Complexity, High Framerate, 120 FPS
-* **Resolution:** 1920x1080@120.00
-* **Aspect Ratio:** 16:9 (Pixel Ratio: 1:1)
-* **Format:** YUV444/sRGB/Full
-* **[Preview](https://www.youtube.com/watch?v=k8l0z0LCvNw)**
-* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/grip_combat_racing-005.torrent)
 
-### GRIP: Combat Racing 006
-* **Tags:** Simulation, Racing, Realistic, Futuristic, Fast Motion, Medium Complexity, High Framerate, 120 FPS
-* **Resolution:** 1920x1080@120.00
-* **Aspect Ratio:** 16:9 (Pixel Ratio: 1:1)
-* **Format:** YUV444/sRGB/Full
-* **[Preview](https://www.youtube.com/watch?v=zaLM0xMZgIY)**
-* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/grip_combat_racing-006.torrent)
-
-### GRIP: Combat Racing 007
-* **Tags:** Simulation, Racing, Realistic, Futuristic, Fast Motion, Medium Complexity, High Framerate, 120 FPS
-* **Resolution:** 1920x1080@120.00
-* **Aspect Ratio:** 16:9 (Pixel Ratio: 1:1)
-* **Format:** YUV444/sRGB/Full
-* **[Preview](https://www.youtube.com/watch?v=fcO-R3kVuN8)**
-* **Download:** [Torrent](https://cdn.xaymar.com/releases/ves/cc-by-sa/grip_combat_racing-007.torrent)
 
 ## 4:4:4, Rec 709, 60 FPS
 ### ARMA 3 001: "Short flight section in a Jet"
