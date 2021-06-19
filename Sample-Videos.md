@@ -1,4 +1,4 @@
-Due to size concerns, videos are not shipped by default with the project and have to be downloaded separately. These are provided under various licenses, which must be respected when using these videos for the dataset as the comparison creates derivative work.
+Video are not shipped with the project because of size constraints, and should be downloaded seperately if needed. All videos come with their own license, which must be respected if they are used or shown, either as derivative or direct work.
 
 # Creative Commons Attribution ShareAlike 4.0 <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a>
 This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
