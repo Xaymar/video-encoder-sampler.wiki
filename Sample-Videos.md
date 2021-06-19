@@ -8,7 +8,7 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 * **Resolution:** 2560x1440@60.00FPS (DAR 16:9, SAR 1:1)
 * **Tags:** Racing, Simulation, Third Person, High Spatial Complexity, Low Temporal Complexity
 * **Format:** YUV444/sRGB/PC
-* **Download:** [Torrent](https://cdn.xaymar.com/encoding-samples/video/grip_combat_racing-001.mp4)
+* **Download:** [Torrent](https://cdn.xaymar.com/encoding-samples/video/grip_combat_racing-001.torrent)
 
 
 
