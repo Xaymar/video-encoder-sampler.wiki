@@ -5,13 +5,13 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 
 ## sRGB 4:4:4
 ### GRIP: Combat Racing
-#### [Grip: Combat Racing 001: Yuri Industrial (Rev)](https://www.youtube.com/watch?v=NLJrNlg8QMc)
+#### [Grip: Combat Racing 001: Yuri Industrial (Rev)](https://youtu.be/pORZd0bm3Lk)
 * **Resolution:** 2560x1440@60.00FPS (DAR 16:9, SAR 1:1)
 * **Tags:** Racing, Simulation, Third Person, High Spatial Complexity, Low Temporal Complexity
 * **Format:** YUV444/sRGB/PC
 * **Download:** [Torrent](https://cdn.xaymar.com/encoding-samples/video/grip_combat_racing-001.torrent)
 
-#### [Grip: Combat Racing 002: Atlas Station]()
+#### [Grip: Combat Racing 002: Atlas Station](https://youtu.be/LVO-tiP11Q4)
 * **Resolution:** 2560x1440@60.00FPS (DAR 16:9, SAR 1:1)
 * **Tags:** Racing, Simulation, Third Person, High Spatial Complexity, Low Temporal Complexity
 * **Format:** YUV444/sRGB/PC
