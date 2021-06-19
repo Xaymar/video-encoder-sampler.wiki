@@ -4,10 +4,11 @@ Video are not shipped with the project because of size constraints, and should b
 This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
 
 ## sRGB 4:4:4
-### Grip: Combat Racing
+### Grip: Combat Racing 001
 * **Resolution:** 2560x1440@60.00FPS (DAR 16:9, SAR 1:1)
 * **Tags:** Racing, Simulation, Third Person, High Spatial Complexity, Low Temporal Complexity
 * **Format:** YUV444/sRGB/PC
+* **Preview:** [Preview](https://www.youtube.com/watch?v=NLJrNlg8QMc)
 * **Download:** [Torrent](https://cdn.xaymar.com/encoding-samples/video/grip_combat_racing-001.torrent)
 
 
