@@ -18,8 +18,10 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 * **Download:** [Torrent](https://cdn.xaymar.com/encoding-samples/video/grip_combat_racing-002.torrent)
 
 ## Template
-### [(Title) (Index): "(Description)"](Preview URL)
+```
+### [(Title) (Index): (Description)](Preview URL)
 * **Resolution:** (Width)x(Height)@(FPS)FPS (DAR X:Y, SAR X:Y)
 * **Tags:** (Tags)
 * **Format:** (Pixel Format)/(Color Space)/(Color Range)
 * **Download:** [Torrent]() | [Direct]()
+```
