@@ -22,7 +22,7 @@ Video are not shipped with the project because of size constraints, and should b
 * **Format:** AVC YUV444/sRGB/PC
 * **Download:** [Torrent](https://cdn.xaymar.com/encoding-samples/video/elude_logicoma_boxbuffergeometry_2560x1440_100fps_YUV444-PC-sRGB.torrent) | [Direct](https://cdn.xaymar.com/encoding-samples/video/elude_logicoma_boxbuffergeometry_2560x1440_100fps_YUV444-PC-sRGB.zip)
 
-### [Grip: Combat Racing: Yuri Industrial (Rev)](https://youtu.be/pORZd0bm3Lk)
+### [Grip: Combat Racing: Yuri Industrial (Rev)](https://youtu.be/T2VedvfFt1Y)
 * <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
 * **Resolution:** 2560x1440x60.00FPS (DAR 16:9, SAR 1:1)
 * **Tags:** Racing, Simulation, Third Person, High Spatial Complexity, Low Temporal Complexity
