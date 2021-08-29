@@ -1,7 +1,7 @@
 Video are not shipped with the project because of size constraints, and should be downloaded seperately if needed. All videos come with their own license, which must be respected if they are used or shown, either as derivative or direct work.
 
 ## 4:4:4 PC sRGB
-### [ARMA 3: Altis Driving](...)
+### [ARMA 3: Altis Driving](https://www.youtube.com/watch?v=ALpu-LPOJU4)
 * <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
 * **Resolution:** 2560x1440x50FPS (DAR 16:9, SAR 1:1)
 * **Tags:** Shooter, First Person, High Spatial Complexity, Medium Temporal Complexity
