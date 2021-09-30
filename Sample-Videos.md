@@ -15,13 +15,6 @@ Video are not shipped with the project because of size constraints, and should b
 * **Format:** AVC YUV444/sRGB/PC
 * **Download:** [Torrent](https://cdn.xaymar.com/encoding-samples/video/arma3_altis-walk-through-foliage_2560x1440_50fps_YUV444-PC-sRGB.torrent) | [Direct](https://cdn.xaymar.com/encoding-samples/video/arma3_altis-walk-through-foliage_2560x1440_50fps_YUV444-PC-sRGB.mp4)
 
-### [Cabin in the Woods](https://youtu.be/AHxmVdcEG8Q)
-* <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
-* **Resolution:** 3840x2160x60FPS (DAR 16:19, SAR 1:1)
-* **Tags:** Prerendered, Nature, Medium Spatial Complexity, Medium Temporal Complexity
-* **Format:** AVC YUV444/sRGB/TV
-* **Download:** [Torrent](https://cdn.xaymar.com/encoding-samples/video/cabin-in-the-woods_3840x2160_60fps_YUV444-TV-sRGB.torrent) | [Direct](https://cdn.xaymar.com/encoding-samples/video/cabin-in-the-woods_3840x2160_60fps_YUV444-TV-sRGB.mp4)
-
 ### [Elude & Logicoma: Boxbuffergeometry](https://cdn.xaymar.com/demoscene/boxbuffergeometry/)
 * **Copyright:** Elude & Logicoma
 * **Resolution:** 2560x1440x100FPS (DAR 16:9, SAR 1:1)
@@ -49,6 +42,15 @@ Video are not shipped with the project because of size constraints, and should b
 * **Tags:** RPG, MMO, Third Person, Medium Spatial Complexity, Medium Temporal Complexity
 * **Format:** Y4M YUV444/sRGB/PC
 * **Download:** [Torrent](https://cdn.xaymar.com/encoding-samples/video/guildwars2-001.torrent) | [Direct](https://cdn.xaymar.com/encoding-samples/video/guildwars2-001.7z)
+
+## 4:4:4 TV sRGB
+
+### [Cabin in the Woods](https://youtu.be/AHxmVdcEG8Q)
+* <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+* **Resolution:** 3840x2160x60FPS (DAR 16:19, SAR 1:1)
+* **Tags:** Prerendered, Nature, Medium Spatial Complexity, Medium Temporal Complexity
+* **Format:** AVC YUV444/sRGB/TV
+* **Download:** [Torrent](https://cdn.xaymar.com/encoding-samples/video/cabin-in-the-woods_3840x2160_60fps_YUV444-TV-sRGB.torrent) | [Direct](https://cdn.xaymar.com/encoding-samples/video/cabin-in-the-woods_3840x2160_60fps_YUV444-TV-sRGB.mp4)
 
 ## Template
 ```
