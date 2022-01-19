@@ -43,6 +43,14 @@ Video are not shipped with the project because of size constraints, and should b
 * **Format:** Y4M YUV444/sRGB/PC
 * **Download:** [Torrent](https://cdn.xaymar.com/encoding-samples/video/guildwars2-001.torrent) | [Direct](https://cdn.xaymar.com/encoding-samples/video/guildwars2-001.7z)
 
+### [Monster Hunter Rise: Shrine Ruins 1](https://www.youtube.com/watch?v=XMV4aWRrnlU)
+* <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+* **Copyright:** Michael Fabian Dirks
+* **Resolution:** 2560x1440x50FPS (DAR 16:9, SAR 1:1)
+* **Tags:** Action, Third Person, Nature, Medium Spatial Complexity, Low Temporal Complexity
+* **Format:** YUV444/sRGB/PC
+* **Download:** [Torrent](https://cdn.xaymar.com/encoding-samples/video/monster-hunter-rise_shrine-ruins-1_2560x1440_50fps_YUV444-PC-sRGB.mp4.torrent) | [Direct](https://cdn.xaymar.com/encoding-samples/video/monster-hunter-rise_shrine-ruins-1_2560x1440_50fps_YUV444-PC-sRGB.mp4)
+
 ## 4:4:4 TV sRGB
 
 ### [Cabin in the Woods](https://youtu.be/AHxmVdcEG8Q)
