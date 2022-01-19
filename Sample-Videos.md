@@ -3,6 +3,7 @@ Video are not shipped with the project because of size constraints, and should b
 ## 4:4:4 PC sRGB
 ### [ARMA 3: Altis Driving](https://www.youtube.com/watch?v=ALpu-LPOJU4)
 * <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+* **Copyright:** Michael Fabian Dirks
 * **Resolution:** 2560x1440x50FPS (DAR 16:9, SAR 1:1)
 * **Tags:** Shooter, First Person, High Spatial Complexity, Medium Temporal Complexity
 * **Format:** AVC YUV444/sRGB/PC
@@ -10,6 +11,7 @@ Video are not shipped with the project because of size constraints, and should b
 
 ### [ARMA 3: Altis Walk Through Forest](https://www.youtube.com/watch?v=RjwTbdVKT2M)
 * <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+* **Copyright:** Michael Fabian Dirks
 * **Resolution:** 2560x1440x50FPS (DAR 16:9, SAR 1:1)
 * **Tags:** Shooter, First Person, High Spatial Complexity, High Temporal Complexity
 * **Format:** AVC YUV444/sRGB/PC
@@ -24,6 +26,7 @@ Video are not shipped with the project because of size constraints, and should b
 
 ### [Grip: Combat Racing: Yuri Industrial (Rev)](https://youtu.be/T2VedvfFt1Y)
 * <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+* **Copyright:** Michael Fabian Dirks
 * **Resolution:** 2560x1440x60.00FPS (DAR 16:9, SAR 1:1)
 * **Tags:** Racing, Simulation, Third Person, High Spatial Complexity, Low Temporal Complexity
 * **Format:** AVC YUV444/sRGB/PC
@@ -31,6 +34,7 @@ Video are not shipped with the project because of size constraints, and should b
 
 ### [Grip: Combat Racing: Atlas Station](https://youtu.be/oDicnZUZ4vg)
 * <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+* **Copyright:** Michael Fabian Dirks
 * **Resolution:** 2560x1440x60.00FPS (DAR 16:9, SAR 1:1)
 * **Tags:** Racing, Simulation, Third Person, High Spatial Complexity, Low Temporal Complexity
 * **Format:** AVC YUV444/sRGB/PC
@@ -38,6 +42,7 @@ Video are not shipped with the project because of size constraints, and should b
 
 ### [Guild Wars 2: Event before Fire Elemental](https://youtu.be/bmO4qLg2m9w)
 * <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+* **Copyright:** Michael Fabian Dirks
 * **Resolution:** 3440x1440x50FPS (DAR 21.5:9, SAR 1:1)
 * **Tags:** RPG, MMO, Third Person, Medium Spatial Complexity, Medium Temporal Complexity
 * **Format:** Y4M YUV444/sRGB/PC
@@ -55,6 +60,7 @@ Video are not shipped with the project because of size constraints, and should b
 
 ### [Cabin in the Woods](https://youtu.be/AHxmVdcEG8Q)
 * <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+* **Copyright:** Michael Fabian Dirks
 * **Resolution:** 3840x2160x60FPS (DAR 16:19, SAR 1:1)
 * **Tags:** Prerendered, Nature, Medium Spatial Complexity, Medium Temporal Complexity
 * **Format:** AVC YUV444/sRGB/TV
