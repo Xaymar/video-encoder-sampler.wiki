@@ -112,7 +112,7 @@ Video are not shipped with the project because of size constraints, and should b
 | 2560x1440, 50FPS, CFR, 16:9 DAR, 1:1 SAR, H.264/AVC, YUV, 4:4:4, sRGB, PC
 |-
 ! Download
-| [https://cdn.xaymar.com/encoding-samples/video/monster-hunter-rise_shrine-ruins-1_2560x1440_50fps_YUV444-PC-sRGB.mp4.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/monster-hunter-rise_shrine-ruins-1_2560x1440_50fps_YUV444-PC-sRGB.mp4 Direct]
+| [https://cdn.xaymar.com/encoding-samples/video/monster-hunter-rise_shrine-ruins-1_2560x1440_50fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/monster-hunter-rise_shrine-ruins-1_2560x1440_50fps_YUV444-PC-sRGB.mp4 Direct]
 |}
 
 == 4:4:4 TV sRGB ==
