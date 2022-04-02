@@ -35,14 +35,14 @@ Video are not shipped with the project because of size constraints, and should b
 | [ttps://cdn.xaymar.com/encoding-samples/video/arma3_altis-walk-through-foliage_2560x1440_50fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/arma3_altis-walk-through-foliage_2560x1440_50fps_YUV444-PC-sRGB.mp4 Direct]
 |}
 
-### [Elude & Logicoma: Boxbuffergeometry](https://cdn.xaymar.com/demoscene/boxbuffergeometry/)
+=== [https://cdn.xaymar.com/demoscene/boxbuffergeometry/ Elude & Logicoma: Boxbuffergeometry] ===
 * **Copyright:** Elude & Logicoma
 * **Resolution:** 2560x1440x100FPS (DAR 16:9, SAR 1:1)
 * **Tags:** Demoscene, Medium Spatial Complexity, Medium Temporal Complexity
 * **Format:** AVC YUV444/sRGB/PC
 * **Download:** [Torrent](https://cdn.xaymar.com/encoding-samples/video/elude_logicoma_boxbuffergeometry_2560x1440_100fps_YUV444-PC-sRGB.torrent) | [Direct](https://cdn.xaymar.com/encoding-samples/video/elude_logicoma_boxbuffergeometry_2560x1440_100fps_YUV444-PC-sRGB.zip)
 
-### [Grip: Combat Racing: Yuri Industrial (Rev)](https://youtu.be/T2VedvfFt1Y)
+=== [https://youtu.be/T2VedvfFt1Y Grip: Combat Racing: Yuri Industrial (Rev)] === 
 * <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
 * **Copyright:** Michael Fabian Dirks
 * **Resolution:** 2560x1440x60.00FPS (DAR 16:9, SAR 1:1)
@@ -50,7 +50,7 @@ Video are not shipped with the project because of size constraints, and should b
 * **Format:** AVC YUV444/sRGB/PC
 * **Download:** [Torrent](https://cdn.xaymar.com/encoding-samples/video/grip_combat_racing-001.torrent) | [Direct](https://cdn.xaymar.com/encoding-samples/video/grip_combat_racing-001.mp4)
 
-### [Grip: Combat Racing: Atlas Station](https://youtu.be/oDicnZUZ4vg)
+=== [https://youtu.be/oDicnZUZ4vg Grip: Combat Racing: Atlas Station] ===
 * <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
 * **Copyright:** Michael Fabian Dirks
 * **Resolution:** 2560x1440x60.00FPS (DAR 16:9, SAR 1:1)
@@ -58,7 +58,7 @@ Video are not shipped with the project because of size constraints, and should b
 * **Format:** AVC YUV444/sRGB/PC
 * **Download:** [Torrent](https://cdn.xaymar.com/encoding-samples/video/grip_combat_racing-002.torrent) | [Direct](https://cdn.xaymar.com/encoding-samples/video/grip_combat_racing-002.mp4)
 
-### [Guild Wars 2: Event before Fire Elemental](https://youtu.be/bmO4qLg2m9w)
+=== [https://youtu.be/bmO4qLg2m9w Guild Wars 2: Event before Fire Elemental] ===
 * <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
 * **Copyright:** Michael Fabian Dirks
 * **Resolution:** 3440x1440x50FPS (DAR 21.5:9, SAR 1:1)
