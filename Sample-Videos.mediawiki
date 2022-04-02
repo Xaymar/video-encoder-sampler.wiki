@@ -74,22 +74,40 @@ Video are not shipped with the project because of size constraints, and should b
 * **Format:** YUV444/sRGB/PC
 * **Download:** [Torrent](https://cdn.xaymar.com/encoding-samples/video/monster-hunter-rise_shrine-ruins-1_2560x1440_50fps_YUV444-PC-sRGB.mp4.torrent) | [Direct](https://cdn.xaymar.com/encoding-samples/video/monster-hunter-rise_shrine-ruins-1_2560x1440_50fps_YUV444-PC-sRGB.mp4)
 
-## 4:4:4 TV sRGB
+== 4:4:4 TV sRGB ==
 
-### [Cabin in the Woods](https://youtu.be/AHxmVdcEG8Q)
-* <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
-* **Copyright:** Michael Fabian Dirks
-* **Resolution:** 3840x2160x60FPS (DAR 16:19, SAR 1:1)
-* **Tags:** Prerendered, Nature, Medium Spatial Complexity, Medium Temporal Complexity
-* **Format:** AVC YUV444/sRGB/TV
-* **Download:** [Torrent](https://cdn.xaymar.com/encoding-samples/video/cabin-in-the-woods_3840x2160_60fps_YUV444-TV-sRGB.torrent) | [Direct](https://cdn.xaymar.com/encoding-samples/video/cabin-in-the-woods_3840x2160_60fps_YUV444-TV-sRGB.mp4)
+=== [https://youtu.be/AHxmVdcEG8Q Cabin in the Woods] ===
+{|
+|-
+! License
+| <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>. © Michael Fabian Dirks
+|-
+! Tags
+| CGI, Foliage, Nature, Slow Movement
+|-
+! Format
+| 3840x2160, 60FPS, CFR, 16:9 DAR, 1:1 SAR, AVC/H.264, YUV, 4:4:4, sRGB, TV
+|-
+! Download
+| [https://cdn.xaymar.com/encoding-samples/video/cabin-in-the-woods_3840x2160_60fps_YUV444-TV-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/cabin-in-the-woods_3840x2160_60fps_YUV444-TV-sRGB.mp4 Direct]
+|}
 
-## Template
+== Template ==
+
 ```
-### [(Title) (Index): (Description)](Preview URL)
-* **Copyright:** (Copyright, License)
-* **Resolution:** (Width)x(Height)x(FPS)FPS (DAR X:Y, SAR X:Y)
-* **Tags:** (Tags)
-* **Format:** (Pixel Format)/(Color Space)/(Color Range)
-* **Download:** [Torrent]() | [Direct]()
+=== [PreviewLink Title] ===
+{|
+|-
+! License
+| LICENSE AND COPYRIGHT
+|-
+! Tags
+| APPLICABLE TAGS
+|-
+! Format
+| RESOLUTION, FRAMERATE, CFR_OR_VFR, X:Y DAR, X:Y SAR, CODEC, COLOR FORMAT, COLOR SAMPLING, COLOR SPACE, COLOR RANGE
+|-
+! Download
+| [LINK Torrent], [LINK Direct]
+|}
 ```
