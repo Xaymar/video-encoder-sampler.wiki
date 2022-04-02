@@ -36,11 +36,20 @@ Video are not shipped with the project because of size constraints, and should b
 |}
 
 === [https://cdn.xaymar.com/demoscene/boxbuffergeometry/ Elude & Logicoma: Boxbuffergeometry] ===
-* **Copyright:** Elude & Logicoma
-* **Resolution:** 2560x1440x100FPS (DAR 16:9, SAR 1:1)
-* **Tags:** Demoscene, Medium Spatial Complexity, Medium Temporal Complexity
-* **Format:** AVC YUV444/sRGB/PC
-* **Download:** [Torrent](https://cdn.xaymar.com/encoding-samples/video/elude_logicoma_boxbuffergeometry_2560x1440_100fps_YUV444-PC-sRGB.torrent) | [Direct](https://cdn.xaymar.com/encoding-samples/video/elude_logicoma_boxbuffergeometry_2560x1440_100fps_YUV444-PC-sRGB.zip)
+{|
+|-
+! License
+| Elude & Logicoma
+|-
+! Tags
+| Demoscene
+|-
+! Format
+| 2560x1440, 100FPS, Pseudo-CFR, 16:9 DAR, 1:1 SAR, H.264/AVC, YUV, 4:4:4, sRGB, PC
+|-
+! Download
+| [https://cdn.xaymar.com/encoding-samples/video/elude_logicoma_boxbuffergeometry_2560x1440_100fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/elude_logicoma_boxbuffergeometry_2560x1440_100fps_YUV444-PC-sRGB.zip Direct]
+|}
 
 === [https://youtu.be/T2VedvfFt1Y Grip: Combat Racing: Yuri Industrial (Rev)] === 
 * <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
@@ -49,6 +58,20 @@ Video are not shipped with the project because of size constraints, and should b
 * **Tags:** Racing, Simulation, Third Person, High Spatial Complexity, Low Temporal Complexity
 * **Format:** AVC YUV444/sRGB/PC
 * **Download:** [Torrent](https://cdn.xaymar.com/encoding-samples/video/grip_combat_racing-001.torrent) | [Direct](https://cdn.xaymar.com/encoding-samples/video/grip_combat_racing-001.mp4)
+{|
+|-
+! License
+| LICENSE AND COPYRIGHT
+|-
+! Tags
+| APPLICABLE TAGS
+|-
+! Format
+| RESOLUTION, FRAMERATE, CFR_OR_VFR, X:Y DAR, X:Y SAR, CODEC, COLOR FORMAT, COLOR SAMPLING, COLOR SPACE, COLOR RANGE
+|-
+! Download
+| [LINK Torrent], [LINK Direct]
+|}
 
 === [https://youtu.be/oDicnZUZ4vg Grip: Combat Racing: Atlas Station] ===
 * <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
@@ -57,14 +80,36 @@ Video are not shipped with the project because of size constraints, and should b
 * **Tags:** Racing, Simulation, Third Person, High Spatial Complexity, Low Temporal Complexity
 * **Format:** AVC YUV444/sRGB/PC
 * **Download:** [Torrent](https://cdn.xaymar.com/encoding-samples/video/grip_combat_racing-002.torrent) | [Direct](https://cdn.xaymar.com/encoding-samples/video/grip_combat_racing-002.mp4)
+{|
+|-
+! License
+| LICENSE AND COPYRIGHT
+|-
+! Tags
+| APPLICABLE TAGS
+|-
+! Format
+| RESOLUTION, FRAMERATE, CFR_OR_VFR, X:Y DAR, X:Y SAR, CODEC, COLOR FORMAT, COLOR SAMPLING, COLOR SPACE, COLOR RANGE
+|-
+! Download
+| [LINK Torrent], [LINK Direct]
+|}
 
 === [https://youtu.be/bmO4qLg2m9w Guild Wars 2: Event before Fire Elemental] ===
-* <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
-* **Copyright:** Michael Fabian Dirks
-* **Resolution:** 3440x1440x50FPS (DAR 21.5:9, SAR 1:1)
-* **Tags:** RPG, MMO, Third Person, Medium Spatial Complexity, Medium Temporal Complexity
-* **Format:** Y4M YUV444/sRGB/PC
-* **Download:** [Torrent](https://cdn.xaymar.com/encoding-samples/video/guildwars2-001.torrent) | [Direct](https://cdn.xaymar.com/encoding-samples/video/guildwars2-001.7z)
+{|
+|-
+! License
+| <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>. © Michael Fabian Dirks
+|-
+! Tags
+| Game, RPG, MMO, Third Person
+|-
+! Format
+| 3440x1440, 50FPS, Pseudo-CFR, 42:18 DAR, 1:1 SAR, H.264/AVC, YUV, 4:4:4, sRGB, PC
+|-
+! Download
+| [https://cdn.xaymar.com/encoding-samples/video/guildwars2-001.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/guildwars2-001.7z Direct]
+|}
 
 === [https://www.youtube.com/watch?v=XMV4aWRrnlU Monster Hunter Rise: Shrine Ruins 1] ===
 {|
