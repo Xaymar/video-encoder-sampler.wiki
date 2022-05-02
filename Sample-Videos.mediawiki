@@ -64,7 +64,7 @@ Any sample videos which were not rules invalid based on quality criteria.
 | 2560x1440, 60FPS, CFR-like, 16:9 DAR, 1:1 SAR, H.264, YUV, 4:4:4, sRGB, PC
 |-
 ! Download
-| [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_alphatra-wastes_2560x1440_60fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_alphatra-wastes_2560x1440_60fps_YUV444-PC-sRGB.mp4 Direct], [PREVIEW_LINK Preiew]
+| [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_alphatra-wastes_2560x1440_60fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_alphatra-wastes_2560x1440_60fps_YUV444-PC-sRGB.mp4 Direct], [https://www.youtube.com/watch?v=7RB3cz8crLM Preiew]
 |}
 
 === GRIP: Combat Racing - District 404 ===
@@ -128,7 +128,7 @@ Any sample videos which were not rules invalid based on quality criteria.
 | 2560x1440, 60FPS, CFR-like, 16:9 DAR, 1:1 SAR, H.264, YUV, 4:4:4, sRGB, PC
 |-
 ! Download
-| [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_rust_2560x1440_60fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_rust_2560x1440_60fps_YUV444-PC-sRGB.mp4 Direct], [PREVIEW_LINK Preiew]
+| [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_rust_2560x1440_60fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_rust_2560x1440_60fps_YUV444-PC-sRGB.mp4 Direct], [https://www.youtube.com/watch?v=cuQ5qyR-XVc Preiew]
 |}
 
 === Monster Hunter Rise - Shrine Ruins ===
