@@ -1,8 +1,9 @@
 Video are not shipped with the project because of size constraints, and should be downloaded seperately if needed. All videos come with their own license, which must be respected if they are used or shown, either as derivative or direct work.
 
-== 4:4:4 PC sRGB ==
+== Active Samples ==
+Any sample videos which were not rules invalid based on quality criteria.
 
-=== [https://www.youtube.com/watch?v=ALpu-LPOJU4 ARMA 3: Altis Driving] ===
+=== ARMA 3: Altis Driving ===
 {|
 |-
 ! License
@@ -15,11 +16,11 @@ Video are not shipped with the project because of size constraints, and should b
 | 2560x1440, 50 FPS, CFr, 16:9 DAR, 1:1 SAR, AVC/H.264, YUV, 4:4:4, sRGB, PC/Full/Extended
 |-
 ! Download
-| [https://cdn.xaymar.com/encoding-samples/video/arma3_altis-driving_2560x1440_50fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/arma3_altis-driving_2560x1440_50fps_YUV444-PC-sRGB.mp4 Direct]
+| [https://cdn.xaymar.com/encoding-samples/video/arma3_altis-driving_2560x1440_50fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/arma3_altis-driving_2560x1440_50fps_YUV444-PC-sRGB.mp4 Direct], [https://www.youtube.com/watch?v=ALpu-LPOJU4 Preview]
 |}
 
 
-=== [https://www.youtube.com/watch?v=RjwTbdVKT2M ARMA 3: Altis Walk Through Forest] ===
+=== ARMA 3: Altis Walk Through Forest ===
 {|
 |-
 ! License
@@ -32,10 +33,10 @@ Video are not shipped with the project because of size constraints, and should b
 | 2560x1440, 50 FPS, CFr, 16:9 DAR, 1:1 SAR, AVC/H.264, YUV, 4:4:4, sRGB, PC/Full/Extended
 |-
 ! Download
-| [ttps://cdn.xaymar.com/encoding-samples/video/arma3_altis-walk-through-foliage_2560x1440_50fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/arma3_altis-walk-through-foliage_2560x1440_50fps_YUV444-PC-sRGB.mp4 Direct]
+| [ttps://cdn.xaymar.com/encoding-samples/video/arma3_altis-walk-through-foliage_2560x1440_50fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/arma3_altis-walk-through-foliage_2560x1440_50fps_YUV444-PC-sRGB.mp4 Direct], [https://www.youtube.com/watch?v=RjwTbdVKT2M Preview]
 |}
 
-=== [https://cdn.xaymar.com/demoscene/boxbuffergeometry/ Elude & Logicoma: Boxbuffergeometry] ===
+=== Elude & Logicoma: Boxbuffergeometry ===
 {|
 |-
 ! License
@@ -48,8 +49,107 @@ Video are not shipped with the project because of size constraints, and should b
 | 2560x1440, 100FPS, Pseudo-CFR, 16:9 DAR, 1:1 SAR, H.264/AVC, YUV, 4:4:4, sRGB, PC
 |-
 ! Download
-| [https://cdn.xaymar.com/encoding-samples/video/elude_logicoma_boxbuffergeometry_2560x1440_100fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/elude_logicoma_boxbuffergeometry_2560x1440_100fps_YUV444-PC-sRGB.zip Direct]
+| [https://cdn.xaymar.com/encoding-samples/video/elude_logicoma_boxbuffergeometry_2560x1440_100fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/elude_logicoma_boxbuffergeometry_2560x1440_100fps_YUV444-PC-sRGB.zip Direct], [https://cdn.xaymar.com/demoscene/boxbuffergeometry/ Preview]
 |}
+
+=== GRIP: Combat Racing - Alphatra Wastes ===
+{|
+|-
+! License
+| <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>. © Michael Fabian Dirks
+|-
+! Tags
+| Gaming, Racing, Sci-Fi
+|-
+! Format
+| 2560x1440, 60FPS, CFR-like, 16:9 DAR, 1:1 SAR, H.264, YUV, 4:4:4, sRGB, PC
+|-
+! Download
+| [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_alphatra-wastes_2560x1440_60fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_alphatra-wastes_2560x1440_60fps_YUV444-PC-sRGB.mp4 Direct], [PREVIEW_LINK Preiew]
+|}
+
+=== GRIP: Combat Racing - District 404 ===
+{|
+|-
+! License
+| <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>. © Michael Fabian Dirks
+|-
+! Tags
+| Gaming, Racing, Sci-Fi, 
+|-
+! Format
+| 2560x1440, 60FPS, CFR-like, 16:9 DAR, 1:1 SAR, H.264, YUV, 4:4:4, sRGB, PC
+|-
+! Download
+| [LINK Torrent], [https://cdn.xaymar.com/encoding-samples/video/REPLACEME Direct], [PREVIEW_LINK Preiew]
+|}
+
+=== GRIP: Combat Racing - Frigid Ridges ===
+{|
+|-
+! License
+| <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>. © Michael Fabian Dirks
+|-
+! Tags
+| Gaming, Racing, Sci-Fi, 
+|-
+! Format
+| 2560x1440, 60FPS, CFR-like, 16:9 DAR, 1:1 SAR, H.264, YUV, 4:4:4, sRGB, PC
+|-
+! Download
+| [LINK Torrent], [https://cdn.xaymar.com/encoding-samples/video/REPLACEME Direct], [PREVIEW_LINK Preiew]
+|}
+
+=== GRIP: Combat Racing - Lit ===
+{|
+|-
+! License
+| <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>. © Michael Fabian Dirks
+|-
+! Tags
+| Gaming, Racing, Sci-Fi, 
+|-
+! Format
+| 2560x1440, 60FPS, CFR-like, 16:9 DAR, 1:1 SAR, H.264, YUV, 4:4:4, sRGB, PC
+|-
+! Download
+| [LINK Torrent], [https://cdn.xaymar.com/encoding-samples/video/REPLACEME Direct], [PREVIEW_LINK Preiew]
+|}
+
+=== GRIP: Combat Racing - Rust ===
+{|
+|-
+! License
+| <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>. © Michael Fabian Dirks
+|-
+! Tags
+| Gaming, Racing, Sci-Fi, 
+|-
+! Format
+| 2560x1440, 60FPS, CFR-like, 16:9 DAR, 1:1 SAR, H.264, YUV, 4:4:4, sRGB, PC
+|-
+! Download
+| [LINK Torrent], [https://cdn.xaymar.com/encoding-samples/video/REPLACEME Direct], [PREVIEW_LINK Preiew]
+|}
+
+=== [https://www.youtube.com/watch?v=XMV4aWRrnlU Monster Hunter Rise: Shrine Ruins 1] ===
+{|
+|-
+! License
+| <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>. © Michael Fabian Dirks
+|-
+! Tags
+| Game, Action, Adventure, Third Person, Nature, Foliage, Slow Movement
+|-
+! Format
+| 2560x1440, 50FPS, CFR, 16:9 DAR, 1:1 SAR, H.264/AVC, YUV, 4:4:4, sRGB, PC
+|-
+! Download
+| [https://cdn.xaymar.com/encoding-samples/video/monster-hunter-rise_shrine-ruins-1_2560x1440_50fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/monster-hunter-rise_shrine-ruins-1_2560x1440_50fps_YUV444-PC-sRGB.mp4 Direct]
+|}
+
+== Legacy Samples ==
+All samples which were rules to be invalid based on quality provided.
 
 === [https://youtu.be/T2VedvfFt1Y Grip: Combat Racing: Yuri Industrial (Rev)] === 
 {|
@@ -99,24 +199,6 @@ Video are not shipped with the project because of size constraints, and should b
 | [https://cdn.xaymar.com/encoding-samples/video/guildwars2-001.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/guildwars2-001.7z Direct]
 |}
 
-=== [https://www.youtube.com/watch?v=XMV4aWRrnlU Monster Hunter Rise: Shrine Ruins 1] ===
-{|
-|-
-! License
-| <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>. © Michael Fabian Dirks
-|-
-! Tags
-| Game, Action, Adventure, Third Person, Nature, Foliage, Slow Movement
-|-
-! Format
-| 2560x1440, 50FPS, CFR, 16:9 DAR, 1:1 SAR, H.264/AVC, YUV, 4:4:4, sRGB, PC
-|-
-! Download
-| [https://cdn.xaymar.com/encoding-samples/video/monster-hunter-rise_shrine-ruins-1_2560x1440_50fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/monster-hunter-rise_shrine-ruins-1_2560x1440_50fps_YUV444-PC-sRGB.mp4 Direct]
-|}
-
-== 4:4:4 TV sRGB ==
-
 === [https://youtu.be/AHxmVdcEG8Q Cabin in the Woods] ===
 {|
 |-
@@ -136,7 +218,7 @@ Video are not shipped with the project because of size constraints, and should b
 == Template ==
 
 ```
-=== [PREVIEW_LINK TITLE] ===
+=== TITLE ===
 {|
 |-
 ! License
@@ -149,6 +231,6 @@ Video are not shipped with the project because of size constraints, and should b
 | RESOLUTION, FRAMERATE, CFR_OR_VFR, X:Y DAR, X:Y SAR, CODEC, COLOR FORMAT, COLOR SAMPLING, COLOR SPACE, COLOR RANGE
 |-
 ! Download
-| [LINK Torrent], [LINK Direct]
+| [LINK Torrent], [LINK Direct], [PREVIEW_LINK Preiew]
 |}
 ```
