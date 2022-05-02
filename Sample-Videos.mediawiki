@@ -80,7 +80,7 @@ Any sample videos which were not rules invalid based on quality criteria.
 | 2560x1440, 60FPS, CFR-like, 16:9 DAR, 1:1 SAR, H.264, YUV, 4:4:4, sRGB, PC
 |-
 ! Download
-| [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_district-404_2560x1440_60fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_district-404_2560x1440_60fps_YUV444-PC-sRGB.mp4 Direct], [PREVIEW_LINK Preiew]
+| [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_district-404_2560x1440_60fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_district-404_2560x1440_60fps_YUV444-PC-sRGB.mp4 Direct], [https://www.youtube.com/watch?v=rPQYTvMGIcw Preiew]
 |}
 
 === GRIP: Combat Racing - Frigid Ridges ===
@@ -96,7 +96,7 @@ Any sample videos which were not rules invalid based on quality criteria.
 | 2560x1440, 60FPS, CFR-like, 16:9 DAR, 1:1 SAR, H.264, YUV, 4:4:4, sRGB, PC
 |-
 ! Download
-| [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_frigid-ridges_2560x1440_60fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_frigid-ridges_2560x1440_60fps_YUV444-PC-sRGB.mp4 Direct], [PREVIEW_LINK Preiew]
+| [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_frigid-ridges_2560x1440_60fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_frigid-ridges_2560x1440_60fps_YUV444-PC-sRGB.mp4 Direct], [https://www.youtube.com/watch?v=6nLe6zkr6iI Preiew]
 |}
 
 === GRIP: Combat Racing - Lit ===
@@ -112,7 +112,7 @@ Any sample videos which were not rules invalid based on quality criteria.
 | 2560x1440, 60FPS, CFR-like, 16:9 DAR, 1:1 SAR, H.264, YUV, 4:4:4, sRGB, PC
 |-
 ! Download
-| [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_lit_1920x1080_120fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_lit_1920x1080_120fps_YUV444-PC-sRGB.mp4 Direct], [PREVIEW_LINK Preiew]
+| [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_lit_1920x1080_120fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_lit_1920x1080_120fps_YUV444-PC-sRGB.mp4 Direct], [https://www.youtube.com/watch?v=0nmeVJiUzH4 Preiew]
 |}
 
 === GRIP: Combat Racing - Rust ===
