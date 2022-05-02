@@ -33,7 +33,7 @@ Any sample videos which were not rules invalid based on quality criteria.
 | 2560x1440, 50 FPS, CFr, 16:9 DAR, 1:1 SAR, AVC/H.264, YUV, 4:4:4, sRGB, PC/Full/Extended
 |-
 ! Download
-| [ttps://cdn.xaymar.com/encoding-samples/video/arma3_altis-walk-through-foliage_2560x1440_50fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/arma3_altis-walk-through-foliage_2560x1440_50fps_YUV444-PC-sRGB.mp4 Direct], [https://www.youtube.com/watch?v=RjwTbdVKT2M Preview]
+| [https://cdn.xaymar.com/encoding-samples/video/arma3_altis-walk-through-foliage_2560x1440_50fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/arma3_altis-walk-through-foliage_2560x1440_50fps_YUV444-PC-sRGB.mp4 Direct], [https://www.youtube.com/watch?v=RjwTbdVKT2M Preview]
 |}
 
 === Elude & Logicoma: Boxbuffergeometry ===
