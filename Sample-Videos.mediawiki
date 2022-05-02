@@ -81,7 +81,7 @@ Any sample videos which were not rules invalid based on quality criteria.
 | 2560x1440, 60FPS, CFR-like, 16:9 DAR, 1:1 SAR, H.264, YUV, 4:4:4, sRGB, PC
 |-
 ! Download
-| [LINK Torrent], [https://cdn.xaymar.com/encoding-samples/video/REPLACEME Direct], [PREVIEW_LINK Preiew]
+| [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_district-404_2560x1440_60fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_district-404_2560x1440_60fps_YUV444-PC-sRGB.mp4 Direct], [PREVIEW_LINK Preiew]
 |}
 
 === GRIP: Combat Racing - Frigid Ridges ===
@@ -97,7 +97,7 @@ Any sample videos which were not rules invalid based on quality criteria.
 | 2560x1440, 60FPS, CFR-like, 16:9 DAR, 1:1 SAR, H.264, YUV, 4:4:4, sRGB, PC
 |-
 ! Download
-| [LINK Torrent], [https://cdn.xaymar.com/encoding-samples/video/REPLACEME Direct], [PREVIEW_LINK Preiew]
+| [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_frigid-ridges_2560x1440_60fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_frigid-ridges_2560x1440_60fps_YUV444-PC-sRGB.mp4 Direct], [PREVIEW_LINK Preiew]
 |}
 
 === GRIP: Combat Racing - Lit ===
@@ -113,7 +113,7 @@ Any sample videos which were not rules invalid based on quality criteria.
 | 2560x1440, 60FPS, CFR-like, 16:9 DAR, 1:1 SAR, H.264, YUV, 4:4:4, sRGB, PC
 |-
 ! Download
-| [LINK Torrent], [https://cdn.xaymar.com/encoding-samples/video/REPLACEME Direct], [PREVIEW_LINK Preiew]
+| [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_lit_1920x1080_120fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_lit_1920x1080_120fps_YUV444-PC-sRGB.mp4 Direct], [PREVIEW_LINK Preiew]
 |}
 
 === GRIP: Combat Racing - Rust ===
@@ -129,10 +129,10 @@ Any sample videos which were not rules invalid based on quality criteria.
 | 2560x1440, 60FPS, CFR-like, 16:9 DAR, 1:1 SAR, H.264, YUV, 4:4:4, sRGB, PC
 |-
 ! Download
-| [LINK Torrent], [https://cdn.xaymar.com/encoding-samples/video/REPLACEME Direct], [PREVIEW_LINK Preiew]
+| [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_rust_2560x1440_60fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_rust_2560x1440_60fps_YUV444-PC-sRGB.mp4 Direct], [PREVIEW_LINK Preiew]
 |}
 
-=== [https://www.youtube.com/watch?v=XMV4aWRrnlU Monster Hunter Rise: Shrine Ruins 1] ===
+=== Monster Hunter Rise: Shrine Ruins ===
 {|
 |-
 ! License
@@ -142,10 +142,10 @@ Any sample videos which were not rules invalid based on quality criteria.
 | Game, Action, Adventure, Third Person, Nature, Foliage, Slow Movement
 |-
 ! Format
-| 2560x1440, 50FPS, CFR, 16:9 DAR, 1:1 SAR, H.264/AVC, YUV, 4:4:4, sRGB, PC
+| 2560x1440, 50FPS, CFR-like, 16:9 DAR, 1:1 SAR, H.264/AVC, YUV, 4:4:4, sRGB, PC
 |-
 ! Download
-| [https://cdn.xaymar.com/encoding-samples/video/monster-hunter-rise_shrine-ruins-1_2560x1440_50fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/monster-hunter-rise_shrine-ruins-1_2560x1440_50fps_YUV444-PC-sRGB.mp4 Direct]
+| [https://cdn.xaymar.com/encoding-samples/video/monster-hunter-rise_shrine-ruins-1_2560x1440_50fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/monster-hunter-rise_shrine-ruins-1_2560x1440_50fps_YUV444-PC-sRGB.mp4 Direct], [https://www.youtube.com/watch?v=XMV4aWRrnlU Preview]
 |}
 
 == Legacy Samples ==
