@@ -3,7 +3,7 @@ Video are not shipped with the project because of size constraints, and should b
 == Active Samples ==
 Any sample videos which were not rules invalid based on quality criteria.
 
-=== ARMA 3: Altis Driving ===
+=== ARMA 3 - Altis Driving ===
 {|
 |-
 ! License
@@ -19,8 +19,7 @@ Any sample videos which were not rules invalid based on quality criteria.
 | [https://cdn.xaymar.com/encoding-samples/video/arma3_altis-driving_2560x1440_50fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/arma3_altis-driving_2560x1440_50fps_YUV444-PC-sRGB.mp4 Direct], [https://www.youtube.com/watch?v=ALpu-LPOJU4 Preview]
 |}
 
-
-=== ARMA 3: Altis Walk Through Forest ===
+=== ARMA 3 - Altis Walk Through Forest ===
 {|
 |-
 ! License
@@ -132,7 +131,7 @@ Any sample videos which were not rules invalid based on quality criteria.
 | [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_rust_2560x1440_60fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/grip-combat-racing_rust_2560x1440_60fps_YUV444-PC-sRGB.mp4 Direct], [PREVIEW_LINK Preiew]
 |}
 
-=== Monster Hunter Rise: Shrine Ruins ===
+=== Monster Hunter Rise - Shrine Ruins ===
 {|
 |-
 ! License
