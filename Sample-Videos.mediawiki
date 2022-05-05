@@ -13,7 +13,7 @@ Any sample videos which were not rules invalid based on quality criteria.
 | First Person, Shooter, Simulation, Driving, City, Foliage
 |-
 ! Format
-| 2560x1440, 50 FPS, CFr, 16:9 DAR, 1:1 SAR, AVC/H.264, YUV, 4:4:4, sRGB, PC/Full/Extended
+| 2560x1440, 50 FPS, CFR-like, 16:9 DAR, 1:1 SAR, AVC/H.264, YUV, 4:4:4, sRGB, PC/Full/Extended
 |-
 ! Download
 | [https://cdn.xaymar.com/encoding-samples/video/arma3_altis-driving_2560x1440_50fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/arma3_altis-driving_2560x1440_50fps_YUV444-PC-sRGB.mp4 Direct], [https://www.youtube.com/watch?v=ALpu-LPOJU4 Preview]
@@ -29,7 +29,7 @@ Any sample videos which were not rules invalid based on quality criteria.
 | First Person, Shooter, Simulation, Walking, Foliage
 |-
 ! Format
-| 2560x1440, 50 FPS, CFr, 16:9 DAR, 1:1 SAR, AVC/H.264, YUV, 4:4:4, sRGB, PC/Full/Extended
+| 2560x1440, 50 FPS, CFR-like, 16:9 DAR, 1:1 SAR, AVC/H.264, YUV, 4:4:4, sRGB, PC/Full/Extended
 |-
 ! Download
 | [https://cdn.xaymar.com/encoding-samples/video/arma3_altis-walk-through-foliage_2560x1440_50fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/arma3_altis-walk-through-foliage_2560x1440_50fps_YUV444-PC-sRGB.mp4 Direct], [https://www.youtube.com/watch?v=RjwTbdVKT2M Preview]
@@ -45,7 +45,7 @@ Any sample videos which were not rules invalid based on quality criteria.
 | Demoscene
 |-
 ! Format
-| 2560x1440, 100FPS, Pseudo-CFR, 16:9 DAR, 1:1 SAR, H.264/AVC, YUV, 4:4:4, sRGB, PC
+| 2560x1440, 100FPS, CFR-like, 16:9 DAR, 1:1 SAR, H.264/AVC, YUV, 4:4:4, sRGB, PC
 |-
 ! Download
 | [https://cdn.xaymar.com/encoding-samples/video/elude_logicoma_boxbuffergeometry_2560x1440_100fps_YUV444-PC-sRGB.torrent Torrent], [https://cdn.xaymar.com/encoding-samples/video/elude_logicoma_boxbuffergeometry_2560x1440_100fps_YUV444-PC-sRGB.zip Direct], [https://cdn.xaymar.com/demoscene/boxbuffergeometry/ Preview]
